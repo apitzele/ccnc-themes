@@ -1,0 +1,31 @@
+{
+  "id": "tng-ops",
+  "name": "TNG Operations",
+  "author": "Adam Pitzele",
+  "version": "1.2",
+  "description": "Enterprise-D operations console with LCARS cards.",
+  "brands": [
+    "hyundai",
+    "kia"
+  ],
+  "light": false,
+  "colors": {
+    "background": [
+      "#000000",
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#80000000",
+    "card": "#D91A1930",
+    "subtext": "#CEC6FF",
+    "accent": "#FFB455"
+  },
+  "wallpaper": "stars-black.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "cards": "cards"
+}
