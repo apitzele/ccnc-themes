@@ -1,9 +1,9 @@
 {
-  "id": "tng-ops",
-  "name": "TNG Operations",
+  "id": "deck-47",
+  "name": "Deck 47",
   "author": "Adam Pitzele",
   "version": "1.2",
-  "description": "Enterprise-D operations console with LCARS cards.",
+  "description": "Set a course for the scenic route.",
   "brands": [
     "hyundai",
     "kia"
