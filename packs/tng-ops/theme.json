@@ -26,6 +26,6 @@
   "wallpaper": "stars-black.jpg",
   "icons": "icons",
   "boot_video": "boot.mp4",
-  "shutdown_video": null,
+  "shutdown_video": "shutdown.mp4",
   "cards": "cards"
 }
